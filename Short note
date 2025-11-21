@@ -1,0 +1,15 @@
+Weak Password 
+
+A weak password is easy to guess and crack. It usually contains simple words, common patterns, or numbers like “123456” or “password”.
+These passwords are vulnerable to brute force and dictionary attacks because they are short and predictable.
+
+
+Medium Password
+
+A medium password has some complexity, such as a mix of letters, numbers, or symbols, like “password@123”. 
+It is safer than weak passwords but still not highly secure due to limited length or predictable patterns.
+
+
+Strong Password 
+A strong password is long, complex, and unpredictable. It includes uppercase, lowercase, numbers, and special characters, like “PassWord@.786$$”. 
+Strong passwords are resistant to brute force and dictionary attacks because of high complexity and length.
